@@ -32,12 +32,12 @@ Whether you are investigating the circuits behind in-context learning, decoding 
 - [Jul 24, 2025]: Preprint is now available in [SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5345552).
 
 ## Last Updated
-November 29, 2026 at 05:07:42 AM UTC
+November 30, 2026 at 05:45:57 AM UTC
 
 
 ## Theorem
 
-## Papers (1388)
+## Papers (1394)
 - [Mechanistic Decomposition of Sentence Representations](https://arxiv.org/abs/2506.04373)
 - [Domain Switching on the Pareto Front: Multi-Objective Deep Kernel Learning in Automated Piezoresponse Force Microscopy](https://arxiv.org/abs/2506.08073)
 - [Rethinking Crowd-Sourced Evaluation of Neuron Explanations](https://arxiv.org/abs/2506.07985)
@@ -1426,6 +1426,12 @@ November 29, 2026 at 05:07:42 AM UTC
 - [From Observation to Explanation: Mechanistic Interpretability of LLM-Generated Code for Principled Repair](https://arxiv.org/abs/2611.28153)
 - [Social Bias Neurons in Multilingual Language Models: A Mechanistic Interpretability Analysis](https://arxiv.org/abs/2611.32685)
 - [Constructive Causal Abstraction and a Case Study in Mechanistic Interpretability](https://arxiv.org/abs/2611.31795)
+- [iLens: Decoding and Editing Large Language and Vision-Language Model Representations through Isolated Computation](https://arxiv.org/abs/2611.36483)
+- [Agentic Inference of Adsorbate Configurations on Catalyst Surfaces from Vibrational Spectra](https://arxiv.org/abs/2611.36367)
+- [Simulating is not always understanding: When model complexity obscures biology](https://arxiv.org/abs/2608.06998)
+- [Creativity and Hallucinations Share Mechanisms in LLMs](https://arxiv.org/abs/2611.35273)
+- [Understanding Sparse Autoencoder Dictionary Size for Unlearning and Mechanistic Interpretability in LLMs](https://arxiv.org/abs/2611.35253)
+- [Recalibration with Reasoning Priors is all you need for reliable Time-Series Anomaly Detection](https://arxiv.org/abs/2611.35009)
 
 
 ### Dedicated Publication Threads
