@@ -32,12 +32,12 @@ Whether you are investigating the circuits behind in-context learning, decoding 
 - [Jul 24, 2025]: Preprint is now available in [SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5345552).
 
 ## Last Updated
-November 30, 2026 at 05:45:57 AM UTC
+December 1, 2026 at 01:47:58 PM UTC
 
 
 ## Theorem
 
-## Papers (1394)
+## Papers (1403)
 - [Mechanistic Decomposition of Sentence Representations](https://arxiv.org/abs/2506.04373)
 - [Domain Switching on the Pareto Front: Multi-Objective Deep Kernel Learning in Automated Piezoresponse Force Microscopy](https://arxiv.org/abs/2506.08073)
 - [Rethinking Crowd-Sourced Evaluation of Neuron Explanations](https://arxiv.org/abs/2506.07985)
@@ -1432,6 +1432,15 @@ November 30, 2026 at 05:45:57 AM UTC
 - [Creativity and Hallucinations Share Mechanisms in LLMs](https://arxiv.org/abs/2611.35273)
 - [Understanding Sparse Autoencoder Dictionary Size for Unlearning and Mechanistic Interpretability in LLMs](https://arxiv.org/abs/2611.35253)
 - [Recalibration with Reasoning Priors is all you need for reliable Time-Series Anomaly Detection](https://arxiv.org/abs/2611.35009)
+- [LensLapse: In-Browser Logit Lens for Interactive Exploration of Language Model Training Dynamics](https://arxiv.org/abs/2611.41539)
+- [Interpreting Driving World Models with Spatial Block-Sparse Features](https://arxiv.org/abs/2611.41523)
+- [SteeringFrames: Innocuous Changes that Steer Multimodal Language Models](https://arxiv.org/abs/2611.40293)
+- [Optimizing Local Explanations in Private Tree Ensembles](https://arxiv.org/abs/2611.40069)
+- [What Can Activation Patching Actually Establish? Reachable-State Geometry and the Limits of Mechanistic Evidence](https://arxiv.org/abs/2611.39166)
+- [Transformer Connectomics: Structural and Functional Connectivity as a Network-Level Lens on Attention Heads](https://arxiv.org/abs/2611.38535)
+- [The geometry of forgetting and plasticity in continual learning: A boundary-anchored three-protocol analysis framework](https://arxiv.org/abs/2611.38487)
+- [Exact Solutions and Topological Phase Transitions to Boolean Logic in Minimal RNNs](https://arxiv.org/abs/2611.38168)
+- [Mapping metabolic aging and disease-associated acceleration using an interpretable NMR-based clock](https://arxiv.org/abs/2611.37996)
 
 
 ### Dedicated Publication Threads
