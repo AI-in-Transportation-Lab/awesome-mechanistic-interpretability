@@ -32,12 +32,12 @@ Whether you are investigating the circuits behind in-context learning, decoding 
 - [Jul 24, 2025]: Preprint is now available in [SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5345552).
 
 ## Last Updated
-December 1, 2026 at 01:47:58 PM UTC
+December 2, 2026 at 07:44:49 PM UTC
 
 
 ## Theorem
 
-## Papers (1403)
+## Papers (1406)
 - [Mechanistic Decomposition of Sentence Representations](https://arxiv.org/abs/2506.04373)
 - [Domain Switching on the Pareto Front: Multi-Objective Deep Kernel Learning in Automated Piezoresponse Force Microscopy](https://arxiv.org/abs/2506.08073)
 - [Rethinking Crowd-Sourced Evaluation of Neuron Explanations](https://arxiv.org/abs/2506.07985)
@@ -1441,6 +1441,9 @@ December 1, 2026 at 01:47:58 PM UTC
 - [The geometry of forgetting and plasticity in continual learning: A boundary-anchored three-protocol analysis framework](https://arxiv.org/abs/2611.38487)
 - [Exact Solutions and Topological Phase Transitions to Boolean Logic in Minimal RNNs](https://arxiv.org/abs/2611.38168)
 - [Mapping metabolic aging and disease-associated acceleration using an interpretable NMR-based clock](https://arxiv.org/abs/2611.37996)
+- [Modelling the electrophysiological interactions between human pluripotent cell-derived cardiomyocyte grafts and host ventricular tissue](https://arxiv.org/abs/2605.01083)
+- [Resource competition and environmental filtering in microbial communities are shaped by the geometry of growth responses](https://arxiv.org/abs/2612.01748)
+- [Identifying direction and temporal weighting in predictive cognitive maps](https://arxiv.org/abs/2612.00566)
 
 
 ### Dedicated Publication Threads
