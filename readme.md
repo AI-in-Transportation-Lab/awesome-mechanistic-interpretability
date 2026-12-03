@@ -32,12 +32,12 @@ Whether you are investigating the circuits behind in-context learning, decoding 
 - [Jul 24, 2025]: Preprint is now available in [SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5345552).
 
 ## Last Updated
-December 2, 2026 at 07:44:49 PM UTC
+December 3, 2026 at 11:19:24 PM UTC
 
 
 ## Theorem
 
-## Papers (1406)
+## Papers (1410)
 - [Mechanistic Decomposition of Sentence Representations](https://arxiv.org/abs/2506.04373)
 - [Domain Switching on the Pareto Front: Multi-Objective Deep Kernel Learning in Automated Piezoresponse Force Microscopy](https://arxiv.org/abs/2506.08073)
 - [Rethinking Crowd-Sourced Evaluation of Neuron Explanations](https://arxiv.org/abs/2506.07985)
@@ -1444,6 +1444,10 @@ December 2, 2026 at 07:44:49 PM UTC
 - [Modelling the electrophysiological interactions between human pluripotent cell-derived cardiomyocyte grafts and host ventricular tissue](https://arxiv.org/abs/2605.01083)
 - [Resource competition and environmental filtering in microbial communities are shaped by the geometry of growth responses](https://arxiv.org/abs/2612.01748)
 - [Identifying direction and temporal weighting in predictive cognitive maps](https://arxiv.org/abs/2612.00566)
+- [Mechanistic Theory of Foraging on a Continuous Resource Landscape](https://arxiv.org/abs/2612.04161)
+- [AROMA: Adaptive Representation-Oriented Multimodal Actuation for Vision-Language Model Control](https://arxiv.org/abs/2611.15041)
+- [Interpreting Narrative Mechanisms in Language Models](https://arxiv.org/abs/2610.12989)
+- [Integrating Multi-Physics Simulations and Machine Learning to Define the Spatter Mechanism and Process Window in Laser Powder Bed Fusion](https://arxiv.org/abs/2405.07823)
 
 
 ### Dedicated Publication Threads
