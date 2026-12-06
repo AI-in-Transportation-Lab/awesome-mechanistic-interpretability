@@ -32,7 +32,7 @@ Whether you are investigating the circuits behind in-context learning, decoding 
 - [Jul 24, 2025]: Preprint is now available in [SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5345552).
 
 ## Last Updated
-December 5, 2026 at 05:42:08 AM UTC
+December 6, 2026 at 05:25:46 AM UTC
 
 
 ## Theorem
