@@ -32,12 +32,12 @@ Whether you are investigating the circuits behind in-context learning, decoding 
 - [Jul 24, 2025]: Preprint is now available in [SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5345552).
 
 ## Last Updated
-December 7, 2026 at 05:48:05 AM UTC
+December 8, 2026 at 09:28:59 AM UTC
 
 
 ## Theorem
 
-## Papers (1410)
+## Papers (1414)
 - [Mechanistic Decomposition of Sentence Representations](https://arxiv.org/abs/2506.04373)
 - [Domain Switching on the Pareto Front: Multi-Objective Deep Kernel Learning in Automated Piezoresponse Force Microscopy](https://arxiv.org/abs/2506.08073)
 - [Rethinking Crowd-Sourced Evaluation of Neuron Explanations](https://arxiv.org/abs/2506.07985)
@@ -1448,6 +1448,10 @@ December 7, 2026 at 05:48:05 AM UTC
 - [AROMA: Adaptive Representation-Oriented Multimodal Actuation for Vision-Language Model Control](https://arxiv.org/abs/2611.15041)
 - [Interpreting Narrative Mechanisms in Language Models](https://arxiv.org/abs/2610.12989)
 - [Integrating Multi-Physics Simulations and Machine Learning to Define the Spatter Mechanism and Process Window in Laser Powder Bed Fusion](https://arxiv.org/abs/2405.07823)
+- [A compartmental radiobiological model of vascular damage and indirect cell death in hypofractionated radiotherapy](https://arxiv.org/abs/2612.10932)
+- [Knowledge Circuits for Knowledge Manipulation in Large Language Models](https://arxiv.org/abs/2612.09775)
+- [Interpreting Learned Self-Organization in Neural Particle Automata: Analysis and Visualization of Internal Dynamics](https://arxiv.org/abs/2612.09387)
+- [Beyond Do-Calculus: From Distributional Identifiability to Algorithmic Mechanistic Causation](https://arxiv.org/abs/2612.08099)
 
 
 ### Dedicated Publication Threads
