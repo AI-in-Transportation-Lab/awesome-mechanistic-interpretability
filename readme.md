@@ -32,12 +32,12 @@ Whether you are investigating the circuits behind in-context learning, decoding 
 - [Jul 24, 2025]: Preprint is now available in [SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5345552).
 
 ## Last Updated
-December 8, 2026 at 09:28:59 AM UTC
+December 9, 2026 at 09:07:25 AM UTC
 
 
 ## Theorem
 
-## Papers (1414)
+## Papers (1416)
 - [Mechanistic Decomposition of Sentence Representations](https://arxiv.org/abs/2506.04373)
 - [Domain Switching on the Pareto Front: Multi-Objective Deep Kernel Learning in Automated Piezoresponse Force Microscopy](https://arxiv.org/abs/2506.08073)
 - [Rethinking Crowd-Sourced Evaluation of Neuron Explanations](https://arxiv.org/abs/2506.07985)
@@ -1452,6 +1452,8 @@ December 8, 2026 at 09:28:59 AM UTC
 - [Knowledge Circuits for Knowledge Manipulation in Large Language Models](https://arxiv.org/abs/2612.09775)
 - [Interpreting Learned Self-Organization in Neural Particle Automata: Analysis and Visualization of Internal Dynamics](https://arxiv.org/abs/2612.09387)
 - [Beyond Do-Calculus: From Distributional Identifiability to Algorithmic Mechanistic Causation](https://arxiv.org/abs/2612.08099)
+- [An agentic CVD platform for human-AI collaborative investigation of 2D material growth](https://arxiv.org/abs/2612.12292)
+- [Do Internal Representations Reveal Hallucinations? Predictive, Geometric, and Intervention Evidence Across LLMs](https://arxiv.org/abs/2612.11983)
 
 
 ### Dedicated Publication Threads
