@@ -32,12 +32,12 @@ Whether you are investigating the circuits behind in-context learning, decoding 
 - [Jul 24, 2025]: Preprint is now available in [SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5345552).
 
 ## Last Updated
-December 10, 2026 at 12:35:19 PM UTC
+December 11, 2026 at 01:16:30 PM UTC
 
 
 ## Theorem
 
-## Papers (1417)
+## Papers (1420)
 - [Mechanistic Decomposition of Sentence Representations](https://arxiv.org/abs/2506.04373)
 - [Domain Switching on the Pareto Front: Multi-Objective Deep Kernel Learning in Automated Piezoresponse Force Microscopy](https://arxiv.org/abs/2506.08073)
 - [Rethinking Crowd-Sourced Evaluation of Neuron Explanations](https://arxiv.org/abs/2506.07985)
@@ -1455,6 +1455,9 @@ December 10, 2026 at 12:35:19 PM UTC
 - [An agentic CVD platform for human-AI collaborative investigation of 2D material growth](https://arxiv.org/abs/2612.12292)
 - [Do Internal Representations Reveal Hallucinations? Predictive, Geometric, and Intervention Evidence Across LLMs](https://arxiv.org/abs/2612.11983)
 - [Moisture-Driven Corrosion of Ni--Cr Alloys in MgCl_2_2--NaCl Molten Salts: A Coupled Reaction--Diffusion Phase-Field Study](https://arxiv.org/abs/2612.13993)
+- [Opening the Black-Box Operator: Mechanistic Interpretability for LLM-Driven Algorithm Design](https://arxiv.org/abs/2612.16837)
+- [Linguistic and Orientation Anchoring: Diagnosing VLM Failures in Fine-Grained Visual Matching](https://arxiv.org/abs/2612.16273)
+- [Can we intervene in a Deep Learning Weather Prediction Model? --- Opportunities and Perspectives](https://arxiv.org/abs/2612.16160)
 
 
 ### Dedicated Publication Threads
