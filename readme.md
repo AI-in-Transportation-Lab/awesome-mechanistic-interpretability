@@ -1466,6 +1466,8 @@ December 11, 2026 at 01:16:30 PM UTC
 
 ## Library
 
+- [Circuit Lantern](https://github.com/IlyaKhalafi/CircuitLantern) - A local web app for transformer activation tracing, residual patching, attention head ablation, and sparse autoencoder experiments.
+
 ## Tutorial
 
 ### Written Tutorials
