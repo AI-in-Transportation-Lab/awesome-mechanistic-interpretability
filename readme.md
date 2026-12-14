@@ -32,12 +32,12 @@ Whether you are investigating the circuits behind in-context learning, decoding 
 - [Jul 24, 2025]: Preprint is now available in [SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5345552).
 
 ## Last Updated
-December 13, 2026 at 11:16:54 AM UTC
+December 14, 2026 at 12:01:18 PM UTC
 
 
 ## Theorem
 
-## Papers (1420)
+## Papers (1424)
 - [Mechanistic Decomposition of Sentence Representations](https://arxiv.org/abs/2506.04373)
 - [Domain Switching on the Pareto Front: Multi-Objective Deep Kernel Learning in Automated Piezoresponse Force Microscopy](https://arxiv.org/abs/2506.08073)
 - [Rethinking Crowd-Sourced Evaluation of Neuron Explanations](https://arxiv.org/abs/2506.07985)
@@ -1458,6 +1458,10 @@ December 13, 2026 at 11:16:54 AM UTC
 - [Opening the Black-Box Operator: Mechanistic Interpretability for LLM-Driven Algorithm Design](https://arxiv.org/abs/2612.16837)
 - [Linguistic and Orientation Anchoring: Diagnosing VLM Failures in Fine-Grained Visual Matching](https://arxiv.org/abs/2612.16273)
 - [Can we intervene in a Deep Learning Weather Prediction Model? --- Opportunities and Perspectives](https://arxiv.org/abs/2612.16160)
+- [What, Where, Why: Explainable Weight-Space Debiasing of Vision-Language Models](https://arxiv.org/abs/2612.18990)
+- [MechAudit: Mechanistic Auditing of Gender Bias in AI-assisted Asylum Adjudication using Sparse Autoencoders](https://arxiv.org/abs/2612.18756)
+- [A Two-Axis Evaluation Metric for Trustworthiness in Sparse Autoencoders for Mechanistic Interpretability](https://arxiv.org/abs/2612.18644)
+- [Transformer-in-Paper and The Next Word Lab: An open hands-on resource for language-model literacy](https://arxiv.org/abs/2612.17593)
 
 
 ### Dedicated Publication Threads
