@@ -32,12 +32,12 @@ Whether you are investigating the circuits behind in-context learning, decoding 
 - [Jul 24, 2025]: Preprint is now available in [SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5345552).
 
 ## Last Updated
-December 14, 2026 at 12:01:18 PM UTC
+December 15, 2026 at 05:58:48 PM UTC
 
 
 ## Theorem
 
-## Papers (1424)
+## Papers (1436)
 - [Mechanistic Decomposition of Sentence Representations](https://arxiv.org/abs/2506.04373)
 - [Domain Switching on the Pareto Front: Multi-Objective Deep Kernel Learning in Automated Piezoresponse Force Microscopy](https://arxiv.org/abs/2506.08073)
 - [Rethinking Crowd-Sourced Evaluation of Neuron Explanations](https://arxiv.org/abs/2506.07985)
@@ -1462,6 +1462,18 @@ December 14, 2026 at 12:01:18 PM UTC
 - [MechAudit: Mechanistic Auditing of Gender Bias in AI-assisted Asylum Adjudication using Sparse Autoencoders](https://arxiv.org/abs/2612.18756)
 - [A Two-Axis Evaluation Metric for Trustworthiness in Sparse Autoencoders for Mechanistic Interpretability](https://arxiv.org/abs/2612.18644)
 - [Transformer-in-Paper and The Next Word Lab: An open hands-on resource for language-model literacy](https://arxiv.org/abs/2612.17593)
+- [Interpretability (Propositional and Mechanistic) Needs Behavior](https://arxiv.org/abs/2612.22864)
+- [Thermal Origin of Tumor Treating Fields-Associated Proliferation Inhibition in an In Vitro U87MG Model](https://arxiv.org/abs/2612.22299)
+- [Using Mechanistic Interpretability to Attack the Multilingual Gap in Safety Alignment](https://arxiv.org/abs/2607.01859)
+- [From mechanistic simulation to agentic operational intelligence for adaptive and sustainable wastewater treatment](https://arxiv.org/abs/2612.21545)
+- [Matryoshka Transcoders and Hierarchy Misalignment: When SAE Absorption Protection Does Not Transfer](https://arxiv.org/abs/2612.21282)
+- [SENS: Self-Evolving LLM via OPD for Needs-Driven Synthesis](https://arxiv.org/abs/2612.20551)
+- [CircuitPERTURB: certifying circuit claims in LLMs beyond their prompt set](https://arxiv.org/abs/2612.20402)
+- [ChemoMAE: Self-Supervised Spectral Representation Learning Reveals Chemical Heterogeneity in Historical Wood](https://arxiv.org/abs/2611.34581)
+- [Predictive Sparse Autoencoders: A JEPA Objective for Mechanistic Interpretability of Time-Series Foundation Models](https://arxiv.org/abs/2612.19921)
+- [Opening the black box of entrepreneurial AI advice: how internal representations shape opportunity verdicts](https://arxiv.org/abs/2609.15277)
+- [Turning AI success on human benchmarks into cognitive discovery](https://arxiv.org/abs/2612.19611)
+- [PurCA: a physics-based generative model for cardiac digital twins](https://arxiv.org/abs/2612.19380)
 
 
 ### Dedicated Publication Threads
