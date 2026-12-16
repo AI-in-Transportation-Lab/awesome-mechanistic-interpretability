@@ -32,12 +32,12 @@ Whether you are investigating the circuits behind in-context learning, decoding 
 - [Jul 24, 2025]: Preprint is now available in [SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5345552).
 
 ## Last Updated
-December 15, 2026 at 05:58:48 PM UTC
+December 16, 2026 at 10:49:53 AM UTC
 
 
 ## Theorem
 
-## Papers (1436)
+## Papers (1437)
 - [Mechanistic Decomposition of Sentence Representations](https://arxiv.org/abs/2506.04373)
 - [Domain Switching on the Pareto Front: Multi-Objective Deep Kernel Learning in Automated Piezoresponse Force Microscopy](https://arxiv.org/abs/2506.08073)
 - [Rethinking Crowd-Sourced Evaluation of Neuron Explanations](https://arxiv.org/abs/2506.07985)
@@ -1474,6 +1474,7 @@ December 15, 2026 at 05:58:48 PM UTC
 - [Opening the black box of entrepreneurial AI advice: how internal representations shape opportunity verdicts](https://arxiv.org/abs/2609.15277)
 - [Turning AI success on human benchmarks into cognitive discovery](https://arxiv.org/abs/2612.19611)
 - [PurCA: a physics-based generative model for cardiac digital twins](https://arxiv.org/abs/2612.19380)
+- [Guiding Social Norm Formation among LLM Agents through Agent-Based Modeling](https://arxiv.org/abs/2612.24593)
 
 
 ### Dedicated Publication Threads
