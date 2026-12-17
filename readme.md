@@ -32,12 +32,12 @@ Whether you are investigating the circuits behind in-context learning, decoding 
 - [Jul 24, 2025]: Preprint is now available in [SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5345552).
 
 ## Last Updated
-December 16, 2026 at 10:49:53 AM UTC
+December 17, 2026 at 04:20:25 AM UTC
 
 
 ## Theorem
 
-## Papers (1437)
+## Papers (1440)
 - [Mechanistic Decomposition of Sentence Representations](https://arxiv.org/abs/2506.04373)
 - [Domain Switching on the Pareto Front: Multi-Objective Deep Kernel Learning in Automated Piezoresponse Force Microscopy](https://arxiv.org/abs/2506.08073)
 - [Rethinking Crowd-Sourced Evaluation of Neuron Explanations](https://arxiv.org/abs/2506.07985)
@@ -1475,6 +1475,9 @@ December 16, 2026 at 10:49:53 AM UTC
 - [Turning AI success on human benchmarks into cognitive discovery](https://arxiv.org/abs/2612.19611)
 - [PurCA: a physics-based generative model for cardiac digital twins](https://arxiv.org/abs/2612.19380)
 - [Guiding Social Norm Formation among LLM Agents through Agent-Based Modeling](https://arxiv.org/abs/2612.24593)
+- [How Tasks Share Control: Diagnosis and Control-Diverse Regularization in Multi-Task RL Post-Training of LLMs](https://arxiv.org/abs/2608.08224)
+- [Grounding One Object at a Time: History Heads Read Generated Boxes to Avoid Repeating Objects in Vision-Language Models](https://arxiv.org/abs/2612.25911)
+- [A cloud-based scientific agentic system for geophysics analysis](https://arxiv.org/abs/2612.25607)
 
 
 ### Dedicated Publication Threads
