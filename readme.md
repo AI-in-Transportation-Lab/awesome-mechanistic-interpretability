@@ -32,12 +32,12 @@ Whether you are investigating the circuits behind in-context learning, decoding 
 - [Jul 24, 2025]: Preprint is now available in [SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5345552).
 
 ## Last Updated
-December 22, 2026 at 05:13:23 AM UTC
+December 23, 2026 at 04:29:48 AM UTC
 
 
 ## Theorem
 
-## Papers (1446)
+## Papers (1458)
 - [Mechanistic Decomposition of Sentence Representations](https://arxiv.org/abs/2506.04373)
 - [Domain Switching on the Pareto Front: Multi-Objective Deep Kernel Learning in Automated Piezoresponse Force Microscopy](https://arxiv.org/abs/2506.08073)
 - [Rethinking Crowd-Sourced Evaluation of Neuron Explanations](https://arxiv.org/abs/2506.07985)
@@ -1484,6 +1484,18 @@ December 22, 2026 at 05:13:23 AM UTC
 - [ESSI: Computationally Efficient Semantic Search for Sparse Autoencoder Concepts](https://arxiv.org/abs/2611.27921)
 - [Towards Coherent Mechanistic Interpretability through Inductive Logic](https://arxiv.org/abs/2605.21303)
 - [An upscaling framework for single-component PFAS adsorption in water-saturated porous media: Model development, calibration, and sensitivity analysis](https://arxiv.org/abs/2612.31113)
+- [Revisiting and Expanding Circuit Overlap Metrics via a Compositional Penguins Task](https://arxiv.org/abs/2612.35319)
+- [Measuring and Improving Sparse Autoencoder Monosemanticity](https://arxiv.org/abs/2612.36745)
+- [Who Modulates Verbatim Memorization? Identifying One Single Neuron to Reduce It yet Preserve LLM Capability](https://arxiv.org/abs/2612.36559)
+- [ReDeEP: Detecting Hallucination in Retrieval-Augmented Generation via Mechanistic Interpretability](https://arxiv.org/abs/2410.11414)
+- [Evolutionary Search for Epistatic Circuits in LLMs](https://arxiv.org/abs/2612.35760)
+- [Reconstruct What Matters: Representation Cleaning for Sparse Autoencoders](https://arxiv.org/abs/2612.35258)
+- [Are Feature Discovery Algorithms Geometrically Biased?](https://arxiv.org/abs/2612.35140)
+- [Mechanistic interpretability of a Gray--Scott emulator with sparse autoencoders](https://arxiv.org/abs/2612.34948)
+- [SEMASIA: A Large-Scale Dataset of Semantically Structured Latent Representations](https://arxiv.org/abs/2605.09485)
+- [Agentic Virtual Cells for Genome-Scale Metabolic Simulation](https://arxiv.org/abs/2612.34245)
+- [Locks Leave Footprints: Learning Where and How to Open Simple Password-Locked Sandbagging Models Without the Password or Labels](https://arxiv.org/abs/2612.33995)
+- [Designing real-time Koopman-based predictive control from nonlinear distributed-parameter models: Application to ethanol steam reforming](https://arxiv.org/abs/2612.33745)
 
 
 ### Dedicated Publication Threads
