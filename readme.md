@@ -32,12 +32,12 @@ Whether you are investigating the circuits behind in-context learning, decoding 
 - [Jul 24, 2025]: Preprint is now available in [SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5345552).
 
 ## Last Updated
-December 24, 2026 at 04:36:50 AM UTC
+December 25, 2026 at 04:16:56 AM UTC
 
 
 ## Theorem
 
-## Papers (1458)
+## Papers (1462)
 - [Mechanistic Decomposition of Sentence Representations](https://arxiv.org/abs/2506.04373)
 - [Domain Switching on the Pareto Front: Multi-Objective Deep Kernel Learning in Automated Piezoresponse Force Microscopy](https://arxiv.org/abs/2506.08073)
 - [Rethinking Crowd-Sourced Evaluation of Neuron Explanations](https://arxiv.org/abs/2506.07985)
@@ -1496,6 +1496,10 @@ December 24, 2026 at 04:36:50 AM UTC
 - [Agentic Virtual Cells for Genome-Scale Metabolic Simulation](https://arxiv.org/abs/2612.34245)
 - [Locks Leave Footprints: Learning Where and How to Open Simple Password-Locked Sandbagging Models Without the Password or Labels](https://arxiv.org/abs/2612.33995)
 - [Designing real-time Koopman-based predictive control from nonlinear distributed-parameter models: Application to ethanol steam reforming](https://arxiv.org/abs/2612.33745)
+- [Attribution Vergence: A Mechanistic Indicator across Grokking and Adversarial Transfer](https://arxiv.org/abs/2612.40643)
+- [The LLM as Social Actor: Toward a Dyadic Psychology of Conversational AI](https://arxiv.org/abs/2612.40457)
+- [Close Enough to Be Dangerous: Structural Shortcuts Behind Large Language Models' Knowledge of ICD Codes](https://arxiv.org/abs/2612.40022)
+- [Finding the Zeitgeist in Time Series Foundation Models](https://arxiv.org/abs/2612.39630)
 
 
 ### Dedicated Publication Threads
