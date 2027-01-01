@@ -32,12 +32,12 @@ Whether you are investigating the circuits behind in-context learning, decoding 
 - [Jul 24, 2025]: Preprint is now available in [SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5345552).
 
 ## Last Updated
-December 31, 2026 at 04:44:46 AM UTC
+January 1, 2027 at 04:59:49 AM UTC
 
 
 ## Theorem
 
-## Papers (1466)
+## Papers (1468)
 - [Mechanistic Decomposition of Sentence Representations](https://arxiv.org/abs/2506.04373)
 - [Domain Switching on the Pareto Front: Multi-Objective Deep Kernel Learning in Automated Piezoresponse Force Microscopy](https://arxiv.org/abs/2506.08073)
 - [Rethinking Crowd-Sourced Evaluation of Neuron Explanations](https://arxiv.org/abs/2506.07985)
@@ -1504,6 +1504,8 @@ December 31, 2026 at 04:44:46 AM UTC
 - [Robust Bayesian-Informed Predict-Update Neural Filtering for Nonlinear Systems under Imperfect Dynamics](https://arxiv.org/abs/2612.41663)
 - [Unifying seismic measurements reveals computational plasticity in a large language model](https://arxiv.org/abs/2612.44155)
 - [Intertemporal Preference Steering in Qwen3 via Contrastive Activation Addition](https://arxiv.org/abs/2608.03892)
+- [Transformers Linearly Represent Constraint-based World Models in Sudoku](https://arxiv.org/abs/2605.18847)
+- [Microstructure polarization and the origin of the Bauschinger effect: insights from dislocation dynamics](https://arxiv.org/abs/2612.49407)
 
 
 ### Dedicated Publication Threads
